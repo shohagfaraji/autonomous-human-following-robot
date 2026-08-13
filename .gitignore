@@ -1,0 +1,33 @@
+# Arduino build output
+build/
+*.bin
+*.elf
+*.eep
+*.hex
+*.map
+*.o
+*.a
+*.d
+
+# Arduino IDE and local tooling
+*.autosave
+.arduinoIDE/
+.clangd/
+.cache/
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.code-workspace
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.log
+*.tmp
+*.temp
+
